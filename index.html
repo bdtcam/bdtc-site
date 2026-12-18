@@ -668,13 +668,13 @@ header{background:var(--bg)!important;color:var(--ink)!important}
 .x-d #xm-snow{display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
 .x-d .hero .in{z-index:2}
 .x-d .xm-bees{display:block;position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
-.xm-fb{position:absolute;width:54px;height:57px;filter:drop-shadow(0 3px 4px rgba(0,0,0,.35))}
+.xm-fb{position:absolute;left:0;width:54px;height:57px;will-change:transform;filter:drop-shadow(0 3px 4px rgba(0,0,0,.35))}
 .xm-fb1{top:18%;animation:xmFly1 26s linear infinite}
 .xm-fb2{top:42%;width:42px;animation:xmFly2 34s linear infinite;animation-delay:-12s}
 .xm-fb3{top:64%;width:48px;animation:xmFly1 30s linear infinite;animation-delay:-20s}
 .xm-fb4{top:30%;width:36px;animation:xmFly2 40s linear infinite;animation-delay:-4s}
-@keyframes xmFly1{0%{left:-8%;transform:translateY(0) rotate(4deg)}25%{transform:translateY(-34px) rotate(-6deg)}50%{transform:translateY(10px) rotate(5deg)}75%{transform:translateY(-22px) rotate(-4deg)}100%{left:106%;transform:translateY(0) rotate(4deg)}}
-@keyframes xmFly2{0%{left:104%;transform:scaleX(-1) translateY(0)}30%{transform:scaleX(-1) translateY(26px)}60%{transform:scaleX(-1) translateY(-18px)}100%{left:-10%;transform:scaleX(-1) translateY(0)}}
+@keyframes xmFly1{0%{transform:translate(-10vw,0) rotate(4deg)}25%{transform:translate(19vw,-34px) rotate(-6deg)}50%{transform:translate(48vw,10px) rotate(5deg)}75%{transform:translate(77vw,-22px) rotate(-4deg)}100%{transform:translate(106vw,0) rotate(4deg)}}
+@keyframes xmFly2{0%{transform:translate(104vw,0) scaleX(-1)}30%{transform:translate(69.8vw,26px) scaleX(-1)}60%{transform:translate(35.6vw,-18px) scaleX(-1)}100%{transform:translate(-10vw,0) scaleX(-1)}}
 @media(max-width:560px){.xm-fb3,.xm-fb4{display:none}.xm-fb{width:40px}.x-d .xm-greet{font-size:12.5px;margin-left:0}}
 @media(prefers-reduced-motion:reduce){.x-d .xm-bees,.x-d #xm-snow{display:none}}
 </style>
