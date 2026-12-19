@@ -1178,6 +1178,7 @@ const setLang=l=>{
  try{localStorage.setItem('bdtc-lang',l)}catch(_){}
 };
 let saved='hy';try{saved=localStorage.getItem('bdtc-lang')||'hy'}catch(_){}
+try{const ql=new URLSearchParams(location.search).get('lang');if(ql&&msg[ql])saved=ql}catch(_){}
 setLang(saved);
 document.addEventListener('click',async e=>{
  const s=e.target.closest('[data-set]');if(s){setLang(s.dataset.set);return}
