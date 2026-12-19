@@ -1,0 +1,20 @@
+{
+  "name": "BDTC NGO — Մեղվաբուծության զարգացման և ուսուցման կենտրոն",
+  "short_name": "BDTC NGO",
+  "description": "Մեղվապահի գործիքներ, նորություններ և դասընթացներ",
+  "start_url": "/?source=homescreen",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#faf6ee",
+  "theme_color": "#1f1d19",
+  "lang": "hy",
+  "icons": [
+    {"src": "/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/img/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Մեղվապահի գործիքներ", "url": "/#tools", "icons": [{"src": "/img/icon-192.png", "sizes": "192x192"}]},
+    {"name": "Հաղորդել դեպքի մասին", "url": "/#report", "icons": [{"src": "/img/icon-192.png", "sizes": "192x192"}]}
+  ]
+}
